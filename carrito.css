@@ -1,0 +1,28 @@
+#carrito-items {
+    padding: 2rem;
+}
+
+#carrito-items div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #f87171;
+    padding: 1rem 0;
+}
+
+#total {
+    text-align: center;
+    padding: 2rem;
+    font-size: 1.2rem;
+}
+
+#checkout {
+    background-color: #ff5722;
+    color: white;
+    padding: 1rem 2rem;
+    font-size: 1.1rem;
+}
+
+#checkout:hover {
+    background-color: #e64a19;
+}

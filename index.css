@@ -1,0 +1,47 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #00ffff;
+}
+
+header {
+    text-transform: initial;
+    background-color: #000000;
+    color: rgb(255, 29, 29);
+    padding: 1rem;
+    text-align: center;
+}
+
+nav a {
+    color: rgb(47, 243, 112);
+    margin: 0 1rem;
+    text-decoration: none;
+}
+
+#productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 2rem;
+}
+
+.producto {
+    background: rgb(24, 194, 216);
+    border: 1px solid #0051ff;
+    padding: 1rem;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    transition: transform 0.2s ease;
+}
+
+footer {
+    background-color: #1f1d1d;
+    color: rgb(255, 120, 120);
+    text-align: center;
+    padding: 1rem;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
